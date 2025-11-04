@@ -1,0 +1,47 @@
+
+input[type="text"] {
+  padding: 8px;
+  border: 2px solid #0077cc;
+  border-radius: 5px;
+  width: 200px;
+}
+
+
+ul {
+  list-style-type: square;
+}
+
+ol {
+  list-style-type: upper-roman;
+}
+
+
+table {
+  width: 60%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #faf7f7;
+}
+
+
+input[type="submit"] {
+  background-color: #0077cc;
+  color: rgb(10, 211, 70);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #005fa3;
+}
